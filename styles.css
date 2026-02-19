@@ -1,0 +1,56 @@
+body {
+  /* background: #f2f2f2; */
+  background:url("Time.jpg") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 120px;
+}
+
+img {
+    width: 100%;
+    display: flex;
+}
+.drum {
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+#timer {
+    font-size: 60px;
+    font-weight: bold;
+    color: #921212;
+    background: #15b34442;
+    padding: 20px 40px;
+    border-radius: 50px;
+    display: inline-block;
+    margin: 20px 0;
+}
+
+.set-time {
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+input[type="number"] {
+    padding: 5px;
+    width: 60px;
+    text-align: center;
+    border-radius: 20px;
+    border: 1px solid #60e408;
+}
+
+button {
+    padding: 12px 24px;
+    margin: 10px;
+    border: none;
+    background: #8ab623;
+    color: #ffffffb7;
+    font-size: 18px;
+    border-radius: 30px;
+}
+
+button:hover {
+    background: #0b3a5a;
+}

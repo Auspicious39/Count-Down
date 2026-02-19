@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="drum">
+    <h1>Timer</h1>
+
+    <div id="timer">00:00:00</div>
+
+    <div class="set-time">
+      <label>Hours:
+        <input type="number" id="setHours" min="0" max="">
+      </label>
+      <label>Minutes:
+        <input type="number" id="setMinutes" min="0" max="">
+      </label>
+      <label>Seconds:
+        <input type="number" id="setSeconds" min="0" max="">
+      </label>
+      <button id="setBtn">Set Timer</button>
+    </div>
+
+    <div class="buttons">
+      <button id="start">Start</button>
+      <button id="stop">Stop</button>
+      <button id="reset">Reset</button>
+    </div>
+  </div>
+
+  <script src="java.js"></script>
+</body>
+
+</html>
